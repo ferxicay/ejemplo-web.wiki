@@ -1,6 +1,6 @@
 <HTML>
 <HEAD>
-<TITLE>Ejemplo 7</TITLE>
+<TITLE>Hosting</TITLE>
 </HEAD>
 <BODY>
 <H1>Fernando Xicay</H1>
